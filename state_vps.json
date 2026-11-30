@@ -2,12 +2,12 @@
   "seen_urls": [
     "https://vpsleegstandbeheer.nl/pand/werkruimte-haarlem-2/",
     "https://vpsleegstandbeheer.nl/pand/kantoorruimtes-haarlem-2/",
+    "https://vpsleegstandbeheer.nl/pand/werkruimte-haarlem-3/",
     "https://vpsleegstandbeheer.nl/pand/werkruimtes-haarlem/",
-    "https://vpsleegstandbeheer.nl/pand/werkruimte-schiphol-rijk/",
-    "https://vpsleegstandbeheer.nl/pand/werkruimte-haarlem-3/"
+    "https://vpsleegstandbeheer.nl/pand/werkruimte-schiphol-rijk/"
   ],
-  "last_check": "2026-11-30T09:41:45.845722",
+  "last_check": "2026-11-30T22:54:26.845380",
   "fail_count": 0,
-  "last_listing_found": "2026-11-30T09:41:45.845649",
+  "last_listing_found": "2026-11-30T22:54:26.845293",
   "last_page_size": 180507
 }
